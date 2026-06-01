@@ -14,7 +14,7 @@
     "framer-motion": "^12.10.4",
     "gh-pages": "^6.3.0",
     "gsap": "^3.13.0",
-    "next": "14.1.0",
+    "next": "15.5.18",
     "phaser": "^3.88.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -23,7 +23,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3",
     "eslint": "^8",
-    "eslint-config-next": "14.1.0"
+    "eslint-config-next": "15.5.18"
   },
   "packageManager": "pnpm@11.4.0"
 }
